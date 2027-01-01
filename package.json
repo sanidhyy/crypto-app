@@ -10,7 +10,7 @@
     "antd": "^6.7.0",
     "chart.js": "^4.5.1",
     "dayjs": "^1.11.23",
-    "html-react-parser": "^6.1.7",
+    "html-react-parser": "^6.1.15",
     "millify": "^6.1.0",
     "react": "^19.3.0",
     "react-chartjs-2": "^5.3.1",
